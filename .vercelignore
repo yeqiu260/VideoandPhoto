@@ -1,0 +1,8 @@
+.env
+storage/
+node_modules/
+server.out.log
+server.err.log
+src/
+deploy/
+ecosystem.config.cjs

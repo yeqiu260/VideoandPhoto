@@ -75,6 +75,8 @@ deploy/nginx.backend.example.conf
 
 前端只需要部署 `public/` 目录。
 
+本仓库已经包含 `vercel.json`，会让 Vercel 只发布 `public/` 静态前端，不会运行 `src/app.js` 后端服务。
+
 部署前把 `public/config.js` 改成：
 
 ```js
@@ -82,6 +84,14 @@ window.MEDIA_API_BASE = "https://api.your-domain.com";
 ```
 
 然后把 `public/` 作为静态站点部署到 Vercel。
+
+如果 Vercel 控制台里手动配置过项目，建议保持：
+
+```text
+Framework Preset: Other
+Build Command: 空
+Output Directory: public
+```
 
 ## 5. 迁移以前上传的视频
 
